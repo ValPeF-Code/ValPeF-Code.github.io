@@ -480,7 +480,6 @@ body.hub {
 body.hub {
   --title-font: "VP Pixel Title", monospace;
   --body-font: "PixelOperator", monospace;
-  --title-spacing: 0.196em;
   --title-shadow: none;
   --panel: #2b2b33;
   --edge: #55555f;
@@ -496,7 +495,6 @@ body.hub {
 
 body.hub.theme-space {
   --title-font: "PixelOperator8", monospace;
-  --title-spacing: 0;
   --title-shadow: 4px 4px 0 #1a35c4;
   --panel: #050819;
   --edge: #1a35c4;
@@ -511,7 +509,6 @@ body.hub.theme-space {
 body.hub.theme-tennis {
   --title-font: "VP Sans Title", sans-serif;
   --body-font: "VP Sans", sans-serif;
-  --title-spacing: 0.085em;
   --title-shadow: none;
   --panel: #141a29;
   --edge: #242b42;
@@ -556,12 +553,7 @@ body.hub.theme-tennis {
 .hub .side-logo {
   font-size: 48px;
   line-height: 36px;
-}
-
-.hub .card .name,
-.hub .side-logo,
-.hub .sidebar h2 {
-  letter-spacing: var(--title-spacing);
+  letter-spacing: 0;
 }
 
 .hub .card .name {
@@ -614,7 +606,6 @@ body.page.theme-tennis {
   --dim: #a0a3b5;
   --px: 0px;
   font-family: "VP Sans", sans-serif;
-  letter-spacing: 0.011em;
   -webkit-font-smoothing: auto;
 }
 
@@ -642,7 +633,7 @@ body.page.theme-tennis {
   font-family: "VP Sans Title", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.085em;
+  letter-spacing: 1px;
   text-shadow: none;
 }
 
@@ -650,6 +641,7 @@ body.page.theme-tennis {
   color: var(--accent);
   font-weight: 700;
   text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 body.page.theme-tennis .section {
@@ -660,7 +652,7 @@ body.page.theme-tennis .section {
   font-family: "VP Sans Title", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.13em;
+  letter-spacing: 1px;
   color: var(--text);
 }
 
@@ -670,10 +662,8 @@ body.page.theme-tennis .section {
   transition: background-color 0.15s ease;
 }
 
-.theme-tennis .dl b,
-.theme-tennis .controls dt {
+.theme-tennis .dl b {
   font-weight: 700;
-  letter-spacing: -0.02em;
 }
 
 .theme-tennis .dl:hover {
@@ -816,7 +806,6 @@ body.page.theme-tennis footer a {
 
 body.hub .card[data-bg="space"] {
   --title-font: "PixelOperator8", monospace;
-  --title-spacing: 0;
   --title-shadow: 4px 4px 0 #1a35c4;
   --panel: #050819;
   --edge: #1a35c4;
@@ -829,7 +818,6 @@ body.hub .card[data-bg="space"] {
 
 body.hub .card[data-bg="tennis"] {
   --title-font: "VP Sans Title", sans-serif;
-  --title-spacing: 0.085em;
   --title-shadow: none;
   --panel: #141a29;
   --edge: #242b42;
