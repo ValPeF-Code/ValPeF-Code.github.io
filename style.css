@@ -97,11 +97,7 @@ a {
 
 .box {
   background: var(--panel);
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--edge),
-    0 var(--px) 0 0 var(--edge),
-    calc(var(--px) * -1) 0 0 0 var(--edge),
-    var(--px) 0 0 0 var(--edge);
+  box-shadow: 0 0 0 var(--px) var(--edge);
 }
 
 .grid {
