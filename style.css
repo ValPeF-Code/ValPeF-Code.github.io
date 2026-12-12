@@ -18,20 +18,43 @@
 }
 
 @font-face {
-  font-family: "Open Sans";
+  font-family: "VP Sans";
   src: url("/fonts/OpenSans-Regular.ttf") format("truetype");
+  size-adjust: 78.6%;
 }
 
 @font-face {
-  font-family: "Open Sans";
+  font-family: "VP Sans";
   src: url("/fonts/OpenSans-Bold.ttf") format("truetype");
   font-weight: 700;
+  size-adjust: 78.6%;
 }
 
 @font-face {
-  font-family: "Open Sans";
+  font-family: "VP Sans";
   src: url("/fonts/OpenSans-ExtraBold.ttf") format("truetype");
   font-weight: 800;
+  size-adjust: 78.6%;
+}
+
+@font-face {
+  font-family: "VP Sans Title";
+  src: url("/fonts/OpenSans-ExtraBold.ttf") format("truetype");
+  font-weight: 100 900;
+  size-adjust: 122.2%;
+}
+
+@font-face {
+  font-family: "VP Pixel Title";
+  src: url("/fonts/PixelOperator.ttf") format("truetype");
+  size-adjust: 154.4%;
+}
+
+@font-face {
+  font-family: "VP Pixel Title";
+  src: url("/fonts/PixelOperator-Bold.ttf") format("truetype");
+  font-weight: bold;
+  size-adjust: 154.4%;
 }
 
 :root {
@@ -455,7 +478,7 @@ body.hub {
 }
 
 body.hub {
-  --title-font: "PixelOperator", monospace;
+  --title-font: "VP Pixel Title", monospace;
   --body-font: "PixelOperator", monospace;
   --title-shadow: none;
   --panel: #2b2b33;
@@ -484,8 +507,8 @@ body.hub.theme-space {
 }
 
 body.hub.theme-tennis {
-  --title-font: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
-  --body-font: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
+  --title-font: "VP Sans Title", sans-serif;
+  --body-font: "VP Sans", sans-serif;
   --title-shadow: none;
   --panel: #141a29;
   --edge: #242b42;
@@ -582,7 +605,7 @@ body.page.theme-tennis {
   --text: #f2f2eb;
   --dim: #a0a3b5;
   --px: 0px;
-  font-family: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
+  font-family: "VP Sans", sans-serif;
   -webkit-font-smoothing: auto;
 }
 
@@ -607,7 +630,7 @@ body.page.theme-tennis {
 }
 
 .theme-tennis .hero h1 {
-  font-family: inherit;
+  font-family: "VP Sans Title", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -626,7 +649,7 @@ body.page.theme-tennis .section {
 }
 
 .theme-tennis .section h2 {
-  font-family: inherit;
+  font-family: "VP Sans Title", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 1px;
