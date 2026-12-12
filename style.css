@@ -12,6 +12,9 @@
 @font-face {
   font-family: "PixelOperator8";
   src: url("/fonts/PixelOperator8.ttf") format("truetype");
+  ascent-override: 97.5%;
+  descent-override: 3.5%;
+  line-gap-override: 0%;
 }
 
 @font-face {
