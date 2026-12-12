@@ -14,6 +14,23 @@
   src: url("/fonts/PixelOperator8.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+}
+
 :root {
   --bg: #0b0d26;
   --panel: #12163a;
@@ -444,7 +461,7 @@ body.hub {
   --radius: 0;
   --tag-bg: #55555f;
   --tag-text: #e4e4ea;
-  --name-size: 28px;
+  --name-size: 22px;
   font-family: var(--body-font);
 }
 
@@ -458,7 +475,7 @@ body.hub.theme-space {
   --art: #0f1233;
   --tag-bg: #1a35c4;
   --tag-text: #e8e8f0;
-  --name-size: 20px;
+  --name-size: 22px;
 }
 
 body.hub.theme-tennis {
@@ -473,7 +490,7 @@ body.hub.theme-tennis {
   --radius: 0;
   --tag-bg: #f2d140;
   --tag-text: #141416;
-  --name-size: 20px;
+  --name-size: 22px;
   -webkit-font-smoothing: auto;
 }
 
@@ -513,6 +530,17 @@ body.hub.theme-tennis {
 
 .hub .card .name {
   font-size: var(--name-size);
+  height: 60px;
+  padding: 0 12px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hub .sidebar h2 {
+  font-size: 30px;
+  line-height: 1.2;
 }
 
 .hub .sidebar p {
@@ -529,22 +557,7 @@ body.hub.theme-tennis {
 body.hub.theme-tennis .card .name,
 body.hub.theme-tennis .sidebar h2 {
   font-weight: 800;
-  letter-spacing: 1px;
   text-transform: uppercase;
-}
-
-body.hub.theme-tennis .sidebar p {
-  font-size: 19px;
-  line-height: 1.5;
-}
-
-body.hub.theme-tennis .tag {
-  font-weight: 700;
-  padding: 4px 12px;
-}
-
-body.hub.theme-tennis .sidebar {
-  box-shadow: -6px 0 0 0 var(--accent);
 }
 
 body.page {
@@ -727,4 +740,43 @@ body.page.theme-tennis {
   .sidebar.game-on .donate {
     display: inline-block;
   }
+}
+
+body.hub.theme-tennis {
+  --radius: 14px;
+}
+
+.hub .card,
+.hub .card .art {
+  overflow: hidden;
+}
+
+.hub .card .art {
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+body.hub.theme-tennis .card {
+  box-shadow: 0 0 0 4px var(--edge);
+}
+
+body.hub.theme-tennis .card:hover,
+body.hub.theme-tennis .card:focus-visible {
+  box-shadow: 0 0 0 4px var(--accent);
+}
+
+body.hub.theme-tennis .tag {
+  border-radius: 8px;
+}
+
+body.page.theme-tennis .box,
+body.page.theme-tennis .hero-text,
+body.page.theme-tennis .hero .art {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+body.page.theme-tennis .dl,
+body.page.theme-tennis .back,
+body.page.theme-tennis footer a {
+  border-radius: 10px;
 }
