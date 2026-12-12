@@ -843,3 +843,17 @@ body.hub .card[data-bg="tennis"] .name {
   font-weight: 800;
   text-transform: uppercase;
 }
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 44px;
+  padding: 0;
+}
+
+.theme-space .back {
+  background: var(--panel);
+  box-shadow: 0 0 0 4px var(--edge);
+}
