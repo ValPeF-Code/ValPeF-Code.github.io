@@ -589,7 +589,7 @@ body.page.theme-tennis {
 .theme-tennis .hero {
   grid-template-columns: 360px 1fr;
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .theme-tennis .hero .art {
@@ -775,4 +775,14 @@ body.page.theme-tennis .dl,
 body.page.theme-tennis .back,
 body.page.theme-tennis footer a {
   border-radius: 10px;
+}
+
+.theme-space .hero {
+  align-items: stretch;
+}
+
+.theme-space .hero-text {
+  background: var(--panel);
+  box-shadow: 0 0 0 var(--px) var(--edge);
+  padding: 24px 28px;
 }
