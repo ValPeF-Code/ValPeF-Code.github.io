@@ -813,3 +813,45 @@ body.page.theme-tennis footer a {
   box-shadow: 0 0 0 var(--px) var(--edge);
   padding: 24px 28px;
 }
+
+body.hub .card[data-bg="space"] {
+  --title-font: "PixelOperator8", monospace;
+  --title-spacing: 0;
+  --title-shadow: 4px 4px 0 #1a35c4;
+  --panel: #050819;
+  --edge: #1a35c4;
+  --accent: #73b3ff;
+  --text: #e8e8f0;
+  --art: #0f1233;
+  --radius: 0;
+  box-shadow: 0 0 0 4px var(--edge);
+}
+
+body.hub .card[data-bg="tennis"] {
+  --title-font: "VP Sans Title", sans-serif;
+  --title-spacing: 0.085em;
+  --title-shadow: none;
+  --panel: #141a29;
+  --edge: #242b42;
+  --accent: #f2d140;
+  --text: #f2f2eb;
+  --art: #1c55b8;
+  --radius: 14px;
+  box-shadow: 0 0 0 4px var(--edge);
+  -webkit-font-smoothing: auto;
+}
+
+body.hub .card[data-bg]:hover,
+body.hub .card[data-bg]:focus-visible {
+  box-shadow: 0 0 0 4px var(--accent);
+}
+
+body.hub .card[data-bg="space"] .name {
+  font-weight: normal;
+  text-transform: none;
+}
+
+body.hub .card[data-bg="tennis"] .name {
+  font-weight: 800;
+  text-transform: uppercase;
+}
