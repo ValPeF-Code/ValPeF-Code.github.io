@@ -203,7 +203,7 @@ footer a {
 }
 
 .back:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .hero {
@@ -856,4 +856,9 @@ body.hub .card[data-bg="tennis"] .name {
 .theme-space .back {
   background: var(--panel);
   box-shadow: 0 0 0 4px var(--edge);
+}
+
+.back {
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
