@@ -616,12 +616,11 @@ body.page.theme-tennis {
 }
 
 .theme-tennis .hero {
-  grid-template-columns: 353px 1fr;
   align-items: stretch;
 }
 
 .theme-tennis .hero .art {
-  aspect-ratio: 1260 / 1000;
+  background: #1c55b8;
 }
 
 .theme-tennis .hero-text {
