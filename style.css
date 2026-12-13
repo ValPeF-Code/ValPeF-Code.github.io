@@ -861,3 +861,63 @@ body.hub .card[data-bg="tennis"] .name {
   user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
+
+body.hub.plain .wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+
+body.hub.plain .logo {
+  text-align: left;
+  font-family: var(--title-font);
+  font-size: 48px;
+  line-height: 36px;
+  letter-spacing: 0;
+  text-shadow: var(--title-shadow);
+  color: var(--text);
+  margin: 24px 0 0;
+}
+
+body.hub.plain .back {
+  color: var(--text);
+  font-family: var(--body-font);
+}
+
+body.hub.plain .back:hover {
+  background: #3a3a44;
+}
+
+.amounts {
+  display: grid;
+  grid-template-columns: repeat(2, 160px);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.amount {
+  height: 56px;
+  font-family: var(--body-font);
+  font-size: 26px;
+  color: var(--text);
+  background: var(--panel);
+  border: 0;
+  box-shadow: 0 0 0 4px var(--edge);
+  cursor: pointer;
+  user-select: none;
+}
+
+.amount:hover {
+  background: #3a3a44;
+}
+
+.amount.on {
+  background: #55555f;
+  box-shadow: 0 0 0 4px #9a9aa6;
+}
+
+.amount.pick {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 160px;
+}
