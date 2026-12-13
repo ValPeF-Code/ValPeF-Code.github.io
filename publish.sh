@@ -13,4 +13,4 @@ if [ "${1:-}" = "zips" ]; then
     "$GAMES"/hyperspace/builds/Hyperspace-{windows,linux,macos}.zip \
     "$GAMES"/tennis/builds/Tennis-{windows,linux,macos}.zip
 fi
-echo "Published: https://valpef-code.github.io"
+echo "Published: https://valpef.com.ar"
