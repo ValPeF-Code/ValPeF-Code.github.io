@@ -11,6 +11,7 @@ git push -q origin main
 if [ "${1:-}" = "zips" ]; then
   gh release upload games --clobber \
     "$GAMES"/hyperspace/builds/Hyperspace-{windows,linux,macos}.zip \
+    "$GAMES"/hyperspace/builds/Hyperspace-android.apk \
     "$GAMES"/tennis/builds/Tennis-{windows,linux,macos}.zip
 fi
 echo "Published: https://valpef.com.ar"
