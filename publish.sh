@@ -12,6 +12,10 @@ if [ "${1:-}" = "zips" ]; then
   gh release upload games --clobber \
     "$GAMES"/hyperspace/builds/Hyperspace-{windows,linux,macos}.zip \
     "$GAMES"/hyperspace/builds/Hyperspace-android.apk \
-    "$GAMES"/tennis/builds/Tennis-{windows,linux,macos}.zip
+    "$GAMES"/tennis/builds/Tennis-{windows,linux,macos}.zip \
+    "$GAMES"/garden/builds/MYgarden-windows.exe \
+    "$GAMES"/garden/builds/MYgarden-linux.deb \
+    "$GAMES"/garden/builds/MYgarden-macos.zip \
+    "$GAMES"/garden/builds/MYgarden-android.apk
 fi
 echo "Published: https://valpef.com.ar"

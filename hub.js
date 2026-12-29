@@ -5,7 +5,7 @@ const body = document.body;
 
 function setTheme(name) {
   layers.forEach((l) => l.classList.toggle("on", l.dataset.bg === name));
-  body.classList.remove("theme-space", "theme-tennis");
+  body.classList.remove("theme-space", "theme-tennis", "theme-garden");
   if (name !== "default") body.classList.add("theme-" + name);
 }
 
