@@ -1094,3 +1094,102 @@ body.hub.theme-garden .card .name,
 body.hub.theme-garden .sidebar h2 {
   text-transform: none;
 }
+
+@font-face {
+  font-family: "VP Garden Title";
+  src: url("/fonts/LobsterTwo-Bold.otf") format("opentype");
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: "VP Garden";
+  src: url("/fonts/ComicNeue-Bold.otf") format("opentype");
+  font-weight: 100 900;
+}
+
+.bg-garden {
+  background: #dcecc0;
+}
+
+body.hub.theme-garden {
+  --title-font: "VP Garden Title", cursive;
+  --body-font: "VP Garden", sans-serif;
+  --panel: #d9a566;
+  --edge: #8a5a2e;
+  --accent: #4f9a3d;
+  --text: #4a2a12;
+  --art: #7dbd59;
+  --radius: 10px;
+  --name-size: 30px;
+}
+
+body.page.theme-garden {
+  --panel: #fdf3d6;
+  --edge: #99663a;
+  --accent: #37722a;
+  --text: #4a2a12;
+  --dim: #6f5436;
+  font-family: "VP Garden", sans-serif;
+}
+
+body.page.theme-garden .box,
+body.page.theme-garden .hero-text,
+body.page.theme-garden .hero .art,
+body.page.theme-garden .section {
+  border-radius: 12px;
+  box-shadow: 0 0 0 6px #99663a;
+}
+
+.theme-garden .hero h1,
+.theme-garden .section h2 {
+  font-family: "VP Garden Title", cursive;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #37722a;
+}
+
+.theme-garden .version {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.theme-garden .hero h1 {
+  font-size: 64px;
+}
+
+.theme-garden .section h2 {
+  font-size: 34px;
+}
+
+.theme-garden .dl,
+.theme-garden .back,
+.theme-garden .dl.mine {
+  color: #4a2a12;
+  background: #d9a566;
+  border: 2px solid #8a5a2e;
+  border-bottom-width: 7px;
+}
+
+body.page.theme-garden .dl,
+body.page.theme-garden .back {
+  border-radius: 10px;
+}
+
+.theme-garden .dl b,
+.theme-garden .back {
+  font-family: "VP Garden Title", cursive;
+  font-size: 26px;
+}
+
+.theme-garden .dl:hover,
+.theme-garden .back:hover {
+  background: #e6b87c;
+}
+
+.theme-garden .dl.mine {
+  background: #ffd257;
+}
+
+.theme-garden .dl.mine:hover {
+  background: #ffe07f;
+}
