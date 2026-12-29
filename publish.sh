@@ -10,9 +10,11 @@ fi
 git push -q origin main
 if [ "${1:-}" = "zips" ]; then
   gh release upload games --clobber \
-    "$GAMES"/hyperspace/builds/Hyperspace-{windows,linux,macos}.zip \
+    "$GAMES"/hyperspace/builds/Hyperspace-{windows,macos}.zip \
     "$GAMES"/hyperspace/builds/Hyperspace-android.apk \
-    "$GAMES"/tennis/builds/Tennis-{windows,linux,macos}.zip \
+    "$GAMES"/tennis/builds/Tennis-{windows,macos}.zip \
+    "$GAMES"/hyperspace/builds/Hyperspace-linux.deb \
+    "$GAMES"/tennis/builds/Tennis-linux.deb \
     "$GAMES"/garden/builds/MYgarden-windows.exe \
     "$GAMES"/garden/builds/MYgarden-linux.deb \
     "$GAMES"/garden/builds/MYgarden-macos.zip \
